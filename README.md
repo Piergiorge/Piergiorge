@@ -2,7 +2,7 @@
   <img src="dna.gif" width="30%">
   <br><br>
   <samp>
-# Hi there, I'm Rafael Mina Piergiorge 👋
+Hi there, I'm Rafael Mina Piergiorge 👋
 
 **Adjunct Professor of Genetics | Human Genetics & Bioinformatics Researcher**
 
