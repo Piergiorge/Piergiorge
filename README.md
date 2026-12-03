@@ -19,7 +19,7 @@ I am an Adjunct Professor in the Department of Genetics (DGEN) at the Institute 
 
 ### 💻 Tech Stack & Bioinformatics Workflows
 * **Languages:** `Python` • `R` • `Bash` • `HTML5` • `JavaScript`
-* **Bioinformatics & Data Science:** `Seurat` • `methylKit` • `Bismark` • `Samtools` • `FastQC` • `ShortRead` • `ggplot2` • `Bioconductor`
+* **Bioinformatics & Data Science:** • `GATK` • `Samtools` • `FastQC` • `VEP` • `ShortRead` • `ggplot2` • `Bioconductor`
 * **Game Design & Interactive Learning:** `HTML/JS` • `Construct 3` • `Unity`
 
 ---
